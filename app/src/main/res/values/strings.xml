@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NEW HOLLAND 007</string>
+    <string name="menu_subtitle">Punjabi Tractor Farming Simulator</string>
+    <string name="btn_drive_now">DRIVE NOW</string>
+    <string name="btn_equipment">EQUIPMENT</string>
+    <string name="btn_settings">SETTINGS</string>
+    <string name="btn_resume">RESUME</string>
+    <string name="btn_main_menu">MAIN MENU</string>
+    <string name="btn_hitch">HITCH</string>
+    <string name="btn_unhitch">UNHITCH</string>
+    <string name="btn_lower_tool">LOWER</string>
+    <string name="btn_raise_tool">RAISE</string>
+    <string name="btn_pto">PTO</string>
+    <string name="btn_tip">TIP BED</string>
+    <string name="btn_spray">SPRAY</string>
+    <string name="btn_horn">HORN</string>
+    <string name="btn_lights">LIGHTS</string>
+    <string name="btn_music">BASS</string>
+    <string name="btn_reset_field">RESET FIELD</string>
+    <string name="btn_spawn_nearby">BRING</string>
+    <string name="label_graphics_quality">Graphics Quality</string>
+    <string name="label_lighting_preset">Lighting (HDRI)</string>
+    <string name="label_steering_mode">Steering Control</string>
+    <string name="label_sound">Engine Audio</string>
+    <string name="label_camera_outside">Outside</string>
+    <string name="label_camera_cabin">Cabin</string>
+    <string name="label_camera_front">Front</string>
+    <string name="label_camera_rear">Rear</string>
+    <string name="label_camera_orbit">360°</string>
+    <string name="desc_steering_wheel">Power steering wheel</string>
+    <string name="desc_headlights">Toggle headlights</string>
+    <string name="desc_left_indicator">Left turn signal</string>
+    <string name="desc_right_indicator">Right turn signal</string>
+    <string name="desc_hazard">Hazard lights</string>
+    <string name="desc_horn">Punjabi air horn</string>
+    <string name="desc_music">Punjabi bass sound system</string>
+    <string name="desc_camera">Cycle camera view</string>
+    <string name="desc_pause">Pause game</string>
+    <string name="desc_menu_hero">New Holland Punjabi tractor parked in golden hour farmland</string>
+    <string name="desc_equipment_panel">Toggle equipment selector</string>
+    <string name="desc_close">Close</string>
+    <string name="desc_reset_cam">Reset camera angle</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "NEW HOLLAND 007",
+  "description": "Realistic offline Indian New Holland Punjabi tractor farming simulator with displacement mapping, HDRI sky lighting, PBR materials, 6 hitchable implements, and authentic engine audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
